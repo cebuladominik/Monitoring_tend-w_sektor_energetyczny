@@ -1,0 +1,50 @@
+{
+    "artykuly": [
+        {
+            "tytul": "Rekordowa aukcja offshore w Wielkiej Brytanii – energia z morza wygrywa z gazem i atomem",
+            "slowa_kluczowe": [
+                "aukcja offshore",
+                "energia wiatrowa",
+                "kontrakty różnicowe"
+            ],
+            "sentyment": "Pozytywny"
+        },
+        {
+            "tytul": "Energia z morza napędza polską gospodarkę – nowa energia, nowe miejsca pracy, nowa wartość",
+            "slowa_kluczowe": [
+                "polityka energetyczna",
+                "miejsca pracy",
+                "rozwój gospodarczy"
+            ],
+            "sentyment": "Pozytywny"
+        },
+        {
+            "tytul": "Wraca opłata mocowa na rachunkach za prąd. Wyższa o 7,5 proc.",
+            "slowa_kluczowe": [
+                "opłata mocowa",
+                "koszty energii",
+                "regulacje"
+            ],
+            "sentyment": "Negatywny"
+        },
+        {
+            "tytul": "Wiatraki na morzu dadzą Polsce więcej energii niż atom",
+            "slowa_kluczowe": [
+                "potencjał energetyczny",
+                "transformacja energetyczna",
+                "miejsca pracy"
+            ],
+            "sentyment": "Pozytywny"
+        },
+        {
+            "tytul": "Polskie firmy zbierają miliardy na farmy wiatrowe na Bałtyku",
+            "slowa_kluczowe": [
+                "finansowanie",
+                "morskie farmy wiatrowe",
+                "inwestycje"
+            ],
+            "sentyment": "Pozytywny"
+        }
+    ],
+    "glowny_trend": "Rozwój morskiej energetyki wiatrowej w Europie, w tym w Polsce, jest napędzany przez pozytywne sygnały z rynku finansowego i politycznego, mimo że istnieją wyzwania związane z kosztami i regulacjami."
+}
