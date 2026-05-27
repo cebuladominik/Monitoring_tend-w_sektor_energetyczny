@@ -1,4 +1,4 @@
-AI Trend Agent - Offshore Energy Analysis (Case Study: Kierunek ORLEN)
+AI Trend Agent - Offshore Energy Analysis
 
 Projekt inteligentnego agenta analitycznego opartego na Dużych Modelach Językowych (LLM), stworzony w ramach procesu rekrutacyjnego do programu stażowego Kierunek ORLEN. System automatyzuje proces monitorowania trendów w sektorze energetycznym, ze szczególnym uwzględnieniem morskiej energetyki wiatrowej (Offshore Wind).
 
